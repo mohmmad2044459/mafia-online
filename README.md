@@ -59,4 +59,3 @@ Angular 20 standalone · Tailwind · Express · Socket.IO · MongoDB
 
 
 
-mongodb+srv://mafia:EMqIipzmtLAPojHJ@cluster0.fc4qrlb.mongodb.net/mafia_online?appName=Cluster0
